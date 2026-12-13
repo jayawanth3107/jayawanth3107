@@ -2,15 +2,15 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./light.svg" alt="Animated profile card for Jayawanth showing his software skills and interests" width="1100">
+    <img src="./light.svg" alt="Jayawanth — software development skills and interests" width="1100">
   </picture>
 </div>
 
-## About
+## Profile
 
-I am a software developer and Diploma in Computer Networking student who enjoys building useful web and mobile products with clear interfaces and dependable workflows.
+Software developer and Diploma in Computer Networking student interested in building useful web and mobile products with clear interfaces and dependable workflows.
 
-## Skills and tech stack
+## Skills and stack
 
 | Area | Technologies |
 |---|---|
@@ -26,12 +26,19 @@ I am a software developer and Diploma in Computer Networking student who enjoys 
 
 Product UI/UX, responsive web and mobile applications, applied AI, networking, and practical backend workflows.
 
-## Projects
+## Selected projects
 
-- **[Jay Tech Attendance Portal](https://github.com/jayawanth3107/-jay-tech-attendance-portal)** *(private, in progress)* — Workforce operations portal with role-scoped access, GPS and photo attendance capture, and a daily-rate payroll preview. Field verification and production rollout are still pending.
-- **[ColdCall Cloud](https://github.com/gouthamsamg/coldcall-cloud)** *(private)* — Software development internship contribution to a cloud-calling CRM, including UI/UX improvements, backend safeguards, and QA. [PR #12](https://github.com/gouthamsamg/coldcall-cloud/pull/12) is open for review and has not been merged.
-- **[SynDx](https://github.com/Creater-jod/synDx)** — Healthcare research prototype. Contributed across application, backend, data/ML, and documentation work. [PR #1 was merged](https://github.com/Creater-jod/synDx/pull/1).
-- **Ride Hub** — Flutter workshop-management app concept focused on technician workflows. [Project notes](./projects/ride-hub/README.md).
+- **[Jay Tech Attendance Portal](https://github.com/jayawanth3107/-jay-tech-attendance-portal)** · *Private, in progress*  
+  Workforce operations portal with role-scoped access, GPS and photo attendance capture, and a daily-rate payroll preview. Field verification and production rollout are pending.
+
+- **[ColdCall Cloud](https://github.com/gouthamsamg/coldcall-cloud)** · *Private*  
+  Software development internship contribution to a cloud-calling CRM, including UI/UX improvements, backend safeguards, and QA. [PR #12](https://github.com/gouthamsamg/coldcall-cloud/pull/12) is open for review and has not been merged.
+
+- **[SynDx](https://github.com/Creater-jod/synDx)**  
+  Healthcare research prototype. Contributed across application, backend, data/ML, and documentation. [PR #1 was merged](https://github.com/Creater-jod/synDx/pull/1).
+
+- **Ride Hub**  
+  Flutter workshop-management app concept focused on technician workflows. [Project notes](./projects/ride-hub/README.md).
 
 ## Experience
 

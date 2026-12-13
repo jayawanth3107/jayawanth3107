@@ -1,65 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
-<title id="title">Jayawanth - skills and interests</title>
-<desc id="desc">An animated card featuring web and mobile development skills, UI and UX, applied AI, and computer networking interests.</desc>
-<defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0B1220"/>
-    <stop offset="1" stop-color="#18263B"/>
-  </linearGradient>
-  <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#55D6BE"/>
-    <stop offset="1" stop-color="#9B8BFF"/>
-  </linearGradient>
-  <radialGradient id="glow">
-    <stop offset="0" stop-color="#37C8AD" stop-opacity=".32"/>
-    <stop offset="1" stop-color="#37C8AD" stop-opacity="0"/>
-  </radialGradient>
-  <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-    <feGaussianBlur stdDeviation="22"/>
-  </filter>
-</defs>
-<rect x="18" y="18" width="1164" height="444" rx="32" fill="url(#background)" stroke="#2B3B50" stroke-width="1.5"/>
-<circle cx="110" cy="78" r="110" fill="url(#glow)" filter="url(#softGlow)" opacity=".75">
-  <animate attributeName="cx" values="110;190;110" dur="18s" repeatCount="indefinite"/>
-</circle>
-<circle cx="1090" cy="70" r="4" fill="#55D6BE" opacity=".72">
-  <animate attributeName="cy" values="70;88;70" dur="6s" repeatCount="indefinite"/>
-</circle>
-<circle cx="1060" cy="414" r="3" fill="#9B8BFF" opacity=".8">
-  <animate attributeName="cy" values="414;398;414" dur="7s" repeatCount="indefinite"/>
-</circle>
-<path d="M60 450 H1140" stroke="#2B3B50" stroke-width="1"/>
-<path d="M60 450 H270" stroke="url(#accentLine)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="210 900">
-  <animate attributeName="stroke-dashoffset" values="0;-900" dur="24s" repeatCount="indefinite"/>
-</path>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+<title id="title">Jayawanth — developer portfolio</title>
+<desc id="desc">A restrained animated portfolio card showing web, mobile and backend skills, with interests in UI and UX, applied AI, product design and computer networks.</desc>
+<style>
+  .grid { opacity: .12; }
+  .accent-mark { animation: reveal .9s cubic-bezier(.2,.8,.2,1) both; transform-origin: 0 0; }
+  .pulse { animation: breathe 6.5s ease-in-out infinite; }
+  @keyframes reveal { from { opacity: 0; transform: scaleY(.2); } to { opacity: 1; transform: scaleY(1); } }
+  @keyframes breathe { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .accent-mark,.pulse { animation: none; } }
+</style>
+<rect x="20" y="20" width="1160" height="420" rx="22" fill="#151A20" stroke="#333B43" stroke-width="1.5"/>
+<g class="grid" stroke="#707981" stroke-width="1">
+  <path d="M100 44V416 M185 44V416 M270 44V416 M355 44V416 M440 44V416 M525 44V416 M610 44V416 M695 44V416 M780 44V416 M865 44V416 M950 44V416 M1035 44V416 M1120 44V416"/>
+</g>
+<rect class="accent-mark" x="65" y="78" width="7" height="286" rx="3.5" fill="#DF5548"/>
+<text x="98" y="100" fill="#DF5548" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.1">SOFTWARE DEVELOPMENT  /  WEB + MOBILE</text>
+<text x="94" y="176" fill="#F4F1EA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="750" letter-spacing="-1.9">Jayawanth</text>
+<text x="98" y="215" fill="#ADB3B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Practical software. Thoughtful experiences.</text>
+<path d="M98 246H178" stroke="#DF5548" stroke-width="3" stroke-linecap="square"/>
+<text x="98" y="294" fill="#ADB3B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">FOCUS</text>
+<text x="98" y="324" fill="#F4F1EA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">Clear interfaces  ·  Useful workflows</text>
+<text x="98" y="352" fill="#F4F1EA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">Thoughtful design  ·  Reliable data</text>
 
-<text x="72" y="89" fill="#55D6BE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.1">SOFTWARE DEVELOPMENT  /  WEB + MOBILE</text>
-<text x="70" y="177" fill="#F4F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-1.8">Jayawanth</text>
-<text x="74" y="218" fill="#B5C2D3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Building useful products with thoughtful, clear experiences.</text>
-<rect x="73" y="251" width="94" height="3" rx="2" fill="url(#accentLine)"/>
-<text x="74" y="294" fill="#7F90A7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">CORE TOOLKIT</text>
-<text x="74" y="326" fill="#F4F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">React  ·  Next.js  ·  TypeScript</text>
-<text x="74" y="354" fill="#F4F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">Supabase  ·  Node.js  ·  Flutter</text>
-<text x="74" y="410" fill="#7F90A7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13">Clean interfaces  ·  Useful workflows  ·  Secure data</text>
-
-<rect x="680" y="68" width="442" height="338" rx="24" fill="#111D30" stroke="#2B3B50" stroke-width="1.2"/>
-<rect x="680" y="68" width="442" height="338" rx="24" fill="none" stroke="url(#accentLine)" stroke-width="1.4" opacity=".35">
-  <animate attributeName="opacity" values=".2;.48;.2" dur="9s" repeatCount="indefinite"/>
-</rect>
-<text x="713" y="111" fill="#7F90A7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">SKILLS + INTERESTS</text>
-<text x="713" y="151" fill="#F4F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">What I work with</text>
-<text x="713" y="184" fill="#B5C2D3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">React · Next.js · TypeScript</text>
-<text x="713" y="211" fill="#B5C2D3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Supabase · PostgreSQL · Flutter</text>
-<path d="M713 236 H1087" stroke="#2B3B50" stroke-width="1"/>
-<text x="713" y="273" fill="#F4F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">What I am curious about</text>
-<rect x="713" y="294" width="106" height="34" rx="17" fill="#1C2B40"/>
-<text x="766" y="316" text-anchor="middle" fill="#DDE7F1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">UI / UX</text>
-<rect x="831" y="294" width="112" height="34" rx="17" fill="#1C2B40"/>
-<text x="887" y="316" text-anchor="middle" fill="#DDE7F1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Applied AI</text>
-<rect x="955" y="294" width="132" height="34" rx="17" fill="#1C2B40"/>
-<text x="1021" y="316" text-anchor="middle" fill="#DDE7F1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Product design</text>
-<rect x="713" y="342" width="177" height="34" rx="17" fill="#1C2B40"/>
-<text x="801" y="364" text-anchor="middle" fill="#DDE7F1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Computer networks</text>
-<rect x="902" y="342" width="185" height="34" rx="17" fill="#1C2B40"/>
-<text x="994" y="364" text-anchor="middle" fill="#DDE7F1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Web + mobile products</text>
+<rect x="700" y="70" width="410" height="310" fill="#1B2128" stroke="#333B43" stroke-width="1"/>
+<rect class="pulse" x="1084" y="86" width="9" height="9" fill="#DF5548"/>
+<text x="728" y="108" fill="#DF5548" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">01 / TOOLKIT</text>
+<text x="728" y="149" fill="#F4F1EA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">React  ·  Next.js  ·  TypeScript</text>
+<text x="728" y="179" fill="#F4F1EA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">Supabase  ·  Node.js  ·  Flutter</text>
+<text x="728" y="209" fill="#ADB3B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">PostgreSQL  ·  Tailwind CSS</text>
+<path d="M728 232H1082" stroke="#333B43" stroke-width="1"/>
+<text x="728" y="271" fill="#DF5548" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">02 / INTERESTS</text>
+<text x="728" y="307" fill="#F4F1EA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">UI / UX  ·  Applied AI</text>
+<text x="728" y="337" fill="#F4F1EA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">Product design  ·  Computer networks</text>
+<text x="98" y="410" fill="#ADB3B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="1.4">COIMBATORE  ·  INDIA</text>
+<text x="1108" y="410" text-anchor="end" fill="#ADB3B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="1.4">PROFILE / 2026</text>
 </svg>
