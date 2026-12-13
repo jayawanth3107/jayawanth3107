@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+<title id="title">Portfolio comp script</title>
+<desc id="desc">A visual workflow sheet summarizing four projects and their documented focus areas, merged into interface, workflow and data themes.</desc>
+<defs><linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#E66A55"/><stop offset="1" stop-color="#E66A55" stop-opacity="0"/></linearGradient></defs>
+<style>
+ .nodes { animation: rise .8s ease-out both; }
+ @keyframes rise { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+ @media (prefers-reduced-motion: reduce) { .nodes { animation: none; } }
+</style>
+<rect width="1200" height="470" rx="18" fill="#111925" stroke="#657387" stroke-opacity=".5"/>
+<text x="64" y="48" fill="#E66A55" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">COMP SCRIPT  /  SELECTED WORK</text>
+<text x="64" y="73" fill="#F1F0EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Projects in context</text>
+<path d="M64 84H1136" stroke="url(#bar)" stroke-width="2"/>
+<g class="nodes"><g><rect x="64" y="100" width="558" height="59" fill="#182333" stroke="#657387" stroke-opacity=".55"/><rect x="64" y="100" width="5" height="59" fill="#E66A55"/><text x="86" y="123" fill="#F1F0EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing=".6">JAY TECH ATTENDANCE PORTAL</text><text x="86" y="143" fill="#A5B0BD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing=".5">GPS / PHOTO · WORKFORCE OPS · PAYROLL PREVIEW</text><path d="M622 130H689" stroke="#657387" stroke-width="1.4"/></g><g><rect x="64" y="178" width="558" height="59" fill="#182333" stroke="#657387" stroke-opacity=".55"/><rect x="64" y="178" width="5" height="59" fill="#E66A55"/><text x="86" y="201" fill="#F1F0EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing=".6">COLD CALL CLOUD</text><text x="86" y="221" fill="#A5B0BD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing=".5">UI / UX · BACKEND SAFEGUARDS · QA</text><path d="M622 208H689" stroke="#657387" stroke-width="1.4"/></g><g><rect x="64" y="256" width="558" height="59" fill="#182333" stroke="#657387" stroke-opacity=".55"/><rect x="64" y="256" width="5" height="59" fill="#E66A55"/><text x="86" y="279" fill="#F1F0EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing=".6">SYNDX</text><text x="86" y="299" fill="#A5B0BD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing=".5">HEALTHCARE RESEARCH · APPLICATION · DATA / ML</text><path d="M622 286H689" stroke="#657387" stroke-width="1.4"/></g><g><rect x="64" y="334" width="558" height="59" fill="#182333" stroke="#657387" stroke-opacity=".55"/><rect x="64" y="334" width="5" height="59" fill="#E66A55"/><text x="86" y="357" fill="#F1F0EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing=".6">RIDE HUB</text><text x="86" y="377" fill="#A5B0BD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing=".5">FLUTTER · WORKSHOP-MANAGEMENT CONCEPT</text><path d="M622 364H689" stroke="#657387" stroke-width="1.4"/></g></g>
+<path d="M689 130V364" stroke="#657387" stroke-width="1.4"/>
+<path d="M689 247H754" stroke="#E66A55" stroke-width="2"/>
+<path d="M746 241L754 247L746 253" fill="none" stroke="#E66A55" stroke-width="2"/>
+<rect x="754" y="113" width="382" height="268" fill="#182333" stroke="#657387" stroke-opacity=".65"/>
+<text x="786" y="149" fill="#E66A55" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">MERGED FOCUS AREAS</text>
+<text x="786" y="191" fill="#F1F0EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">Interfaces</text>
+<text x="786" y="216" fill="#A5B0BD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Responsive UI and product workflows</text>
+<path d="M786 234H1104" stroke="#657387" stroke-opacity=".45"/>
+<text x="786" y="269" fill="#F1F0EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">Applications</text>
+<text x="786" y="294" fill="#A5B0BD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Web and mobile development</text>
+<path d="M786 312H1104" stroke="#657387" stroke-opacity=".45"/>
+<text x="786" y="346" fill="#F1F0EC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">Data and access</text>
+<text x="786" y="367" fill="#A5B0BD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Backend safeguards and reliable records</text>
+</svg>

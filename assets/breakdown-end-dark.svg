@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Thanks for watching</title>
+<desc id="desc">A closing card with a small visual-effects lighting reference: gray sphere, chrome sphere and color chart, alongside Jayawanth's development focus.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#141B27"/><stop offset="1" stop-color="#2B3140"/></linearGradient><radialGradient id="grayBall" cx=".33" cy=".25"><stop stop-color="#FFFFFF"/><stop offset=".35" stop-color="#D8DCE0"/><stop offset="1" stop-color="#89939D"/></radialGradient><radialGradient id="chromeBall" cx=".28" cy=".24"><stop stop-color="#FFFFFF"/><stop offset=".2" stop-color="#AEB8C1"/><stop offset=".34" stop-color="#F6F5F0"/><stop offset=".48" stop-color="#77838D"/><stop offset=".68" stop-color="#FDFCF7"/><stop offset="1" stop-color="#65717C"/></radialGradient></defs>
+<style>.accent { animation: glow 5.5s ease-in-out infinite; } @keyframes glow { 0%,100% { opacity: .45; } 50% { opacity: 1; } } @media (prefers-reduced-motion: reduce) { .accent { animation: none; } }</style>
+<rect width="1200" height="310" rx="18" fill="url(#bg)"/>
+<rect x="55" y="57" width="6" height="194" fill="#E66A55" class="accent"/>
+<text x="86" y="103" fill="#E66A55" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">END CARD  /  THANK YOU</text>
+<text x="84" y="161" fill="#F4F0E8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="750" letter-spacing="-1">Thanks for watching.</text>
+<text x="87" y="195" fill="#ADB5BF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Build with care. Keep learning.</text>
+<text x="87" y="235" fill="#F4F0E8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">React  ·  Next.js  ·  TypeScript  ·  Supabase  ·  Flutter</text>
+<circle cx="798" cy="153" r="56" fill="url(#grayBall)" stroke="#89939D" stroke-width="1"/>
+<circle cx="952" cy="153" r="56" fill="url(#chromeBall)" stroke="#89939D" stroke-width="1"/>
+<circle cx="1103" cy="153" r="56" fill="#F2EDE3" stroke="#89939D" stroke-width="1"/>
+<g><rect x="1063" y="119" width="20" height="20" fill="#A9C5D9"/><rect x="1084" y="119" width="20" height="20" fill="#C8D8A8"/><rect x="1105" y="119" width="20" height="20" fill="#E9D17F"/><rect x="1126" y="119" width="17" height="20" fill="#C95A50"/><rect x="1063" y="140" width="20" height="20" fill="#586B82"/><rect x="1084" y="140" width="20" height="20" fill="#725C76"/><rect x="1105" y="140" width="20" height="20" fill="#DA8A63"/><rect x="1126" y="140" width="17" height="20" fill="#E6E2D8"/><rect x="1063" y="161" width="20" height="20" fill="#3D4249"/><rect x="1084" y="161" width="20" height="20" fill="#777C80"/><rect x="1105" y="161" width="20" height="20" fill="#BFC1BF"/><rect x="1126" y="161" width="17" height="20" fill="#F5F3EB"/></g>
+<g fill="#ADB5BF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" text-anchor="middle"><text x="798" y="231">FORM</text><text x="952" y="231">SYSTEMS</text><text x="1103" y="231">PRODUCTS</text></g>
+<text x="1140" y="278" text-anchor="end" fill="#ADB5BF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.2">WEB  /  MOBILE  /  UI + UX</text>
+</svg>

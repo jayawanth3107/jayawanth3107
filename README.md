@@ -1,52 +1,54 @@
-<div align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./light.svg" alt="Jayawanth — software development skills and interests" width="1100">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-hero-dark.svg">
+    <img alt="Jayawanth — software developer focused on web and mobile products, clear UX and dependable workflows. An original illustrated city skyline with a visual-effects-inspired breakdown; the towers are decorative and do not represent contribution statistics." src="./assets/breakdown-hero-light.svg" width="100%">
   </picture>
-</div>
+</p>
 
-## Profile
+<p align="center"><b>Jayawanth</b> · Software developer building practical web and mobile products.</p>
+<p align="center"><a href="https://github.com/jayawanth3107?tab=repositories">GitHub projects</a> · <a href="./about-me/README.md">About me</a></p>
 
-Software developer and Diploma in Computer Networking student interested in building useful web and mobile products with clear interfaces and dependable workflows.
+**Logline.** I build useful applications with thoughtful interfaces and dependable backend workflows. I am studying computer networking and developing skills across frontend, backend and mobile development.
 
-## Skills and stack
+**Currently building.** Jay Tech Attendance Portal — a private workforce-operations app in progress, with role-scoped access, GPS and photo attendance capture, and a daily-rate payroll preview. Field verification and production rollout are pending.
 
-| Area | Technologies |
-|---|---|
-| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
-| Backend | Node.js, Express.js, REST APIs, Supabase Auth |
-| Data | PostgreSQL, SQLite, Prisma, PostgreSQL row-level security |
-| Mobile | Flutter |
-| Tools | Git, GitHub, GitHub Actions |
+#### Comp script
 
-**Currently learning:** Python, C, MySQL, Linux, and deeper networking fundamentals.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-script-dark.svg">
+    <img alt="Portfolio comp script: four project cards for Jay Tech Attendance Portal, ColdCall Cloud, SynDx and Ride Hub flow into focus areas for interfaces, workflows and data. No activity or popularity metrics are shown." src="./assets/breakdown-script-light.svg" width="100%">
+  </picture>
+</p>
 
-## Interests
+<details>
+<summary><sub>Reading the breakdown</sub></summary>
 
-Product UI/UX, responsive web and mobile applications, applied AI, networking, and practical backend workflows.
+- **Hero:** An original city illustration about building useful systems. Its tower heights are decorative; they do not represent contribution counts or activity.
+- **Comp script:** The project cards summarize work and concepts documented below. They do not imply the projects share a codebase or technology stack.
+- **End card:** A small lighting-reference scene closes the portfolio.
+- **Motion:** The SVG artwork uses CSS animation and disables it when reduced motion is preferred.
 
-## Selected projects
+</details>
 
-- **[Jay Tech Attendance Portal](https://github.com/jayawanth3107/-jay-tech-attendance-portal)** · *Private, in progress*  
-  Workforce operations portal with role-scoped access, GPS and photo attendance capture, and a daily-rate payroll preview. Field verification and production rollout are pending.
+#### Credits
 
-- **[ColdCall Cloud](https://github.com/gouthamsamg/coldcall-cloud)** · *Private*  
-  Software development internship contribution to a cloud-calling CRM, including UI/UX improvements, backend safeguards, and QA. [PR #12](https://github.com/gouthamsamg/coldcall-cloud/pull/12) is open for review and has not been merged.
+- **[Jay Tech Attendance Portal](https://github.com/jayawanth3107/-jay-tech-attendance-portal)** · Private, in progress. Workforce workflows, GPS/photo attendance capture and a payroll preview. Field rollout is pending.
+- **[ColdCall Cloud](https://github.com/gouthamsamg/coldcall-cloud)** · Private CRM contribution: UI/UX improvements, backend safeguards and QA. [PR #12](https://github.com/gouthamsamg/coldcall-cloud/pull/12) is open for review and has not been merged.
+- **[SynDx](https://github.com/Creater-jod/synDx)** · Healthcare research prototype; contributions across application, backend, data/ML and documentation. [PR #1 was merged](https://github.com/Creater-jod/synDx/pull/1).
+- **Ride Hub** · Flutter workshop-management app concept. [Project notes](./projects/ride-hub/README.md).
 
-- **[SynDx](https://github.com/Creater-jod/synDx)**  
-  Healthcare research prototype. Contributed across application, backend, data/ML, and documentation. [PR #1 was merged](https://github.com/Creater-jod/synDx/pull/1).
+**Toolkit:** React · Next.js · TypeScript · JavaScript · Node.js · Express.js · Supabase · PostgreSQL · SQLite · Prisma · Flutter · Tailwind CSS · GitHub Actions
 
-- **Ride Hub**  
-  Flutter workshop-management app concept focused on technician workflows. [Project notes](./projects/ride-hub/README.md).
+**Interests:** Product UI/UX · Applied AI · Computer networks · Responsive web and mobile apps
 
-## Experience
+**Experience:** Software Development Intern at SAMG Infotech; App Development Intern at Dextra Technologies, Chennai.
 
-- **Software Development Intern · SAMG Infotech** — Existing application analysis, UI/UX improvements, backend safeguards, and QA.
-- **App Development Intern · Dextra Technologies, Chennai** — Application development internship.
+**Education:** Diploma in Computer Networking · PSG Polytechnic College, Coimbatore · 2025–2027
 
-## Education
-
-**Diploma in Computer Networking** · PSG Polytechnic College, Coimbatore · 2025–2027
-
-[Extended About Me](./about-me/README.md) · [GitHub](https://github.com/jayawanth3107)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-end-dark.svg">
+    <img alt="End card: a visual-effects lighting reference with gray, chrome and color-chart spheres, closing with thanks and Jayawanth's web and mobile development toolkit." src="./assets/breakdown-end-light.svg" width="100%">
+  </picture>
+</p>
